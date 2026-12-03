@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Beimenet" />
+  <title>Beimenet Sisay's Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind compiled CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+/>
+</head>
+
+<body class="bg-warm-white text-deep-espresso font-body overflow-x-hidden">
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 py-5 flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="#hero" class="font-display text-2xl text-choco-brown tracking-widest hover:opacity-70 transition-opacity">
+        <!-- EDITABLE: Replace with your initials or name -->
+        Beimenet Sisay<span class="text-muted-sage">.</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="hidden md:flex items-center gap-10">
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA + hamburger -->
+      <div class="flex items-center gap-6">
+        <a href="#contact" class="hidden md:inline-block btn-primary text-xs py-3 px-6">
+          Get In Touch
+        </a>
+        <button
+  id="hamburger"
+  aria-label="Open menu"
+  aria-expanded="false"
+  aria-controls="mobile-menu"
+  class="md:hidden flex flex-col gap-1.5 p-1"
+>
+          <span class="ham-line block w-6 h-0.5 bg-choco-brown transition-all duration-300"></span>
+          <span class="ham-line block w-6 h-0.5 bg-choco-brown transition-all duration-300"></span>
+          <span class="ham-line block w-4 h-0.5 bg-choco-brown transition-all duration-300 ml-2"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu"
+       class="fixed inset-0 z-40 bg-choco-brown flex flex-col justify-center items-center gap-10
+              translate-x-full opacity-0 pointer-events-none"
+       aria-hidden="true">
+    <button id="close-menu" aria-label="Close menu"
+            class="absolute top-6 right-8 text-warm-white text-3xl font-light leading-none">&times;</button>
+    <ul class="flex flex-col items-center gap-8 text-center">
+      <li><a href="#about"     class="font-display text-5xl text-warm-white hover:text-soft-mint transition-colors mobile-nav-link">About</a></li>
+      <li><a href="#projects"  class="font-display text-5xl text-warm-white hover:text-soft-mint transition-colors mobile-nav-link">Projects</a></li>
+      <li><a href="#skills"    class="font-display text-5xl text-warm-white hover:text-soft-mint transition-colors mobile-nav-link">Skills</a></li>
+      <li><a href="#education" class="font-display text-5xl text-warm-white hover:text-soft-mint transition-colors mobile-nav-link">Education</a></li>
+      <li><a href="#contact"   class="font-display text-5xl text-warm-white hover:text-soft-mint transition-colors mobile-nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="mt-4 btn-outline border-warm-white text-warm-white hover:bg-warm-white hover:text-choco-brown mobile-nav-link">
+      Get In Touch
+    </a>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="hero" class="relative min-h-screen bg-soft-mint flex flex-col justify-end pb-16 md:pb-24 overflow-hidden">
+
+    <!-- Background editorial large text -->
+    <div class="absolute top-0 right-0 font-display text-[18vw] text-choco-brown/5 leading-none select-none pointer-events-none pr-4 pt-16 hidden lg:block">
+      DEV
+    </div>
+
+    
+
+    <!-- Vertical side label -->
+    <div class="hidden lg:block absolute right-10 bottom-32 writing-vertical text-xs uppercase tracking-widest text-muted-sage font-body font-semibold select-none">
+      Scroll to explore
+    </div>
+
+    <!-- Hero content -->
+    <div class="max-w-7xl mx-auto px-6 md:px-10 w-full">
+
+      <!-- Section label -->
+      <div class="section-label mb-6 reveal">
+        <!-- EDITABLE: Your role or tagline -->
+        Engineering Student & Aspiring Developer
+      </div>
+
+      <!-- Main headline -->
+      <h1 class="font-display text-[13vw] md:text-[11vw] lg:text-[9vw] text-choco-brown leading-[0.9] mb-6 reveal" style="transition-delay:100ms">
+        HELLO,<br />
+        I'M A<br />
+        <span class="text-stroke">DEVELOPER</span><br />
+        IN THE MAKING.
+      </h1>
+
+      <!-- Supporting text + buttons -->
+      <div class="mt-10 grid md:grid-cols-2 gap-10 items-end">
+        <p class="font-body text-lg md:text-xl text-deep-espresso/80 max-w-lg leading-relaxed reveal" style="transition-delay:200ms">
+          Engineering student. Creative thinker. Aspiring software engineer passionate about building meaningful digital experiences.
+        </p>
+
+        <div class="flex flex-wrap gap-4 md:justify-end reveal" style="transition-delay:300ms">
+          <a href="#projects" class="btn-primary">Explore My Work</a>
+          <a href="#contact"  class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+      <span class="text-xs uppercase tracking-widest font-body text-deep-espresso">Scroll</span>
+      <div class="w-px h-10 bg-deep-espresso/40 relative overflow-hidden">
+        <div class="absolute inset-0 bg-choco-brown" style="animation: scroll-line 2s ease infinite;"></div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    @keyframes scroll-line {
+      0%   { transform: translateY(-100%); }
+      100% { transform: translateY(100%); }
+    }
+  </style>
+
+
+  
+
+  <!-- ═══════════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="about" class="bg-butter-yellow py-24 md:py-36">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+
+      <div class="grid md:grid-cols-2 gap-16 md:gap-24 items-start">
+
+        <!-- Left column: heading + label -->
+        <div>
+          <div class="section-label mb-6 reveal">About Me</div>
+          <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-choco-brown leading-none reveal" style="transition-delay:100ms">
+            THE MIND<br />BEHIND<br />THE WORK.
+          </h2>
+
+          <!-- Large decorative number -->
+          <div class="mt-12 font-display text-[12rem] leading-none text-choco-brown/8 select-none hidden md:block">
+            01
+          </div>
+        </div>
+
+        <!-- Right column: about content -->
+        <div class="md:pt-24 space-y-8">
+          <!-- EDITABLE: Replace all bracketed content with your real information -->
+          <p class="font-body text-xl md:text-2xl text-deep-espresso leading-relaxed reveal" style="transition-delay:150ms">
+            I'm <strong>[Your Name]</strong>, an engineering student with a deep passion for software development and technology. I thrive at the intersection of creative problem-solving and technical execution.
+          </p>
+
+          <p class="font-body text-base md:text-lg text-deep-espresso/70 leading-relaxed reveal" style="transition-delay:200ms">
+            Currently pursuing my degree in <strong>[Your Field of Study]</strong> at <strong>[Your University]</strong>, I spend my time building practical solutions, exploring new technologies, and working on projects that make a real difference.
+          </p>
+
+          <p class="font-body text-base md:text-lg text-deep-espresso/70 leading-relaxed reveal" style="transition-delay:250ms">
+            My approach blends analytical thinking with a love for clean, well-crafted software. Whether it's architecting a backend system or designing an intuitive user interface, I care deeply about the craft.
+          </p>
+
+          <!-- Personal details grid -->
+          <div class="grid grid-cols-2 gap-6 pt-6 border-t border-choco-brown/20 reveal" style="transition-delay:300ms">
+            <div>
+              <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Based In</span>
+              <!-- EDITABLE -->
+              <span class="font-body text-deep-espresso font-medium">[Your City, Country]</span>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Studying</span>
+              <!-- EDITABLE -->
+              <span class="font-body text-deep-espresso font-medium">[Your Degree Year]</span>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Focus Area</span>
+              <!-- EDITABLE -->
+              <span class="font-body text-deep-espresso font-medium">Software Development</span>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Status</span>
+              <span class="font-body text-deep-espresso font-medium flex items-center gap-2">
+                <span class="status-dot"></span> Open to opportunities
+              </span>
+            </div>
+          </div>
+
+          <div class="pt-4 reveal" style="transition-delay:350ms">
+            <a href="#contact" class="btn-ghost">
+              Let's talk
+              <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       FEATURED PROJECTS
+  ═══════════════════════════════════════════════ -->
+  <section id="projects" class="bg-warm-white py-24 md:py-36">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+
+      <!-- Section header -->
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-16 md:mb-24 gap-6">
+        <div>
+          <div class="section-label mb-6 reveal">Featured Work</div>
+          <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-choco-brown leading-none reveal" style="transition-delay:100ms">
+            SELECTED<br />PROJECTS.
+          </h2>
+        </div>
+        <p class="max-w-xs font-body text-deep-espresso/60 text-sm leading-relaxed reveal" style="transition-delay:200ms">
+          A collection of projects I've built, explored and continue to develop as an engineering student.
+        </p>
+      </div>
+
+      <!-- ── PROJECT 1: SIDRA ── -->
+      <article class="project-card mb-20 md:mb-32 reveal">
+        <div class="grid md:grid-cols-2 gap-0 items-stretch">
+
+          <!-- Image -->
+          <div class="project-tile h-72 md:h-auto min-h-[380px] bg-soft-mint order-1">
+            <div class="w-full h-full flex items-center justify-center bg-soft-mint relative overflow-hidden group">
+              <!-- Placeholder visual -->
+              <div class="text-center p-8 group-hover:scale-95 transition-transform duration-500">
+                <div class="font-display text-7xl text-choco-brown/20 mb-2">ስድራ</div>
+                <div class="font-display text-4xl text-choco-brown/40">SIDRA</div>
+              </div>
+              <div class="project-overlay">
+                <span class="text-xs uppercase tracking-widest text-muted-sage font-body mb-3">Family & Parenting Platform</span>
+                <h3 class="font-display text-4xl text-warm-white mb-4">SIDRA (ስድራ)</h3>
+                <div class="flex gap-3 flex-wrap">
+                  <!-- EDITABLE: Update with actual links when available -->
+                  <a href="https://sidra-pi-one.vercel.app" class="text-xs uppercase tracking-widest text-soft-mint border-b border-soft-mint/40 hover:border-soft-mint transition-colors pb-0.5">View Project ↗</a>
+                  <a href="https://github.com/Beimenet/sidra" class="text-xs uppercase tracking-widest text-soft-mint border-b border-soft-mint/40 hover:border-soft-mint transition-colors pb-0.5">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="bg-choco-brown p-10 md:p-14 flex flex-col justify-between order-2">
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <span class="text-xs uppercase tracking-widest text-muted-sage font-body font-semibold">01</span>
+                <!-- EDITABLE: Update status label -->
+                <span class="text-xs uppercase tracking-widest font-body font-semibold text-butter-yellow bg-butter-yellow/10 px-3 py-1 border border-butter-yellow/30">In Development</span>
+              </div>
+              <h3 class="font-display text-5xl md:text-6xl text-warm-white mb-6 leading-none">SIDRA<br />(ስድራ)</h3>
+              <!-- EDITABLE: Update description -->
+              <p class="font-body text-warm-white/70 text-base leading-relaxed mb-8">
+                An Ethiopian family and parenting support platform designed to connect families with curated resources, parenting guidance, and community support tailored to Ethiopian cultural values.
+              </p>
+              <!-- EDITABLE: Update tech stack -->
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="text-xs font-body font-medium text-soft-mint border border-soft-mint/30 px-3 py-1">[Tech 1]</span>
+                <span class="text-xs font-body font-medium text-soft-mint border border-soft-mint/30 px-3 py-1">[Tech 2]</span>
+                <span class="text-xs font-body font-medium text-soft-mint border border-soft-mint/30 px-3 py-1">[Tech 3]</span>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <a href="https://sidra-pi-one.vercel.app" class="btn-ghost text-warm-white hover:text-soft-mint group">
+                View Project
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+              <a href="#" class="btn-ghost text-warm-white hover:text-soft-mint group">
+                GitHub
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ── PROJECT 2: CAMPUS HUSTLE ── -->
+      <article class="project-card mb-20 md:mb-32 reveal">
+        <div class="grid md:grid-cols-2 gap-0 items-stretch">
+
+          <!-- Content (left) -->
+          <div class="bg-butter-yellow p-10 md:p-14 flex flex-col justify-between order-2 md:order-1">
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <span class="text-xs uppercase tracking-widest text-muted-sage font-body font-semibold">02</span>
+                <!-- EDITABLE: Update status -->
+                <span class="text-xs uppercase tracking-widest font-body font-semibold text-choco-brown bg-choco-brown/10 px-3 py-1 border border-choco-brown/30">In Development</span>
+              </div>
+              <h3 class="font-display text-5xl md:text-6xl text-choco-brown mb-6 leading-none">CAMPUS<br />HUSTLE</h3>
+              <!-- EDITABLE: Update description -->
+              <p class="font-body text-deep-espresso/70 text-base leading-relaxed mb-8">
+                A student-focused digital platform empowering campus entrepreneurs and freelancers to discover opportunities, connect with peers, and manage their side hustles — all in one place.
+              </p>
+              <!-- EDITABLE: Update tech stack -->
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="text-xs font-body font-medium text-choco-brown border border-choco-brown/30 px-3 py-1">[Tech 1]</span>
+                <span class="text-xs font-body font-medium text-choco-brown border border-choco-brown/30 px-3 py-1">[Tech 2]</span>
+                <span class="text-xs font-body font-medium text-choco-brown border border-choco-brown/30 px-3 py-1">[Tech 3]</span>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <a href="https://campushustl.vercel.app" class="btn-ghost text-choco-brown group">
+                View Project
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+              <a href="#" class="btn-ghost text-choco-brown group">
+                GitHub
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Image (right) -->
+          <div class="project-tile h-72 md:h-auto min-h-[380px] bg-muted-sage order-1 md:order-2">
+            <div class="w-full h-full flex items-center justify-center bg-muted-sage/50 relative overflow-hidden group">
+              <div class="text-center p-8 group-hover:scale-95 transition-transform duration-500">
+                <div class="font-display text-6xl text-choco-brown/20 mb-2">CAMPUS</div>
+                <div class="font-display text-6xl text-choco-brown/40">HUSTLE</div>
+              </div>
+              <div class="project-overlay">
+                <span class="text-xs uppercase tracking-widest text-muted-sage font-body mb-3">Student Platform</span>
+                <h3 class="font-display text-4xl text-warm-white mb-4">CampusHustle</h3>
+                <div class="flex gap-3 flex-wrap">
+                  <a href="#" class="text-xs uppercase tracking-widest text-soft-mint border-b border-soft-mint/40 hover:border-soft-mint transition-colors pb-0.5">View Project ↗</a>
+                  <a href="#" class="text-xs uppercase tracking-widest text-soft-mint border-b border-soft-mint/40 hover:border-soft-mint transition-colors pb-0.5">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ── PROJECT 3: ETHIOPIAN LEARNING HUB ── -->
+      <article class="project-card mb-20 md:mb-32 reveal">
+        <div class="grid md:grid-cols-2 gap-0 items-stretch">
+
+          <!-- Image (left) -->
+          <div class="project-tile h-72 md:h-auto min-h-[380px] bg-choco-brown order-1">
+            <div class="w-full h-full flex items-center justify-center bg-choco-brown relative overflow-hidden group">
+              <div class="text-center p-8 group-hover:scale-95 transition-transform duration-500">
+                <div class="font-display text-5xl text-warm-white/10 mb-2">ትምህርት</div>
+                <div class="font-display text-4xl text-soft-mint/40">LEARN HUB</div>
+              </div>
+              <div class="project-overlay bg-soft-mint/95">
+                <span class="text-xs uppercase tracking-widest text-choco-brown font-body mb-3">Education Platform</span>
+                <h3 class="font-display text-4xl text-choco-brown mb-4">Ethiopian Learning Hub</h3>
+                <div class="flex gap-3 flex-wrap">
+                  <a href="#" class="text-xs uppercase tracking-widest text-choco-brown border-b border-choco-brown/40 hover:border-choco-brown transition-colors pb-0.5">View Project ↗</a>
+                  <a href="#" class="text-xs uppercase tracking-widest text-choco-brown border-b border-choco-brown/40 hover:border-choco-brown transition-colors pb-0.5">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content (right) -->
+          <div class="bg-soft-mint p-10 md:p-14 flex flex-col justify-between order-2">
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <span class="text-xs uppercase tracking-widest text-muted-sage font-body font-semibold">03</span>
+                <!-- EDITABLE: Update status -->
+                <span class="text-xs uppercase tracking-widest font-body font-semibold text-choco-brown bg-choco-brown/10 px-3 py-1 border border-choco-brown/30">In Development</span>
+              </div>
+              <h3 class="font-display text-5xl md:text-6xl text-choco-brown mb-6 leading-none">ETHIOPIAN<br />LEARNING<br />HUB</h3>
+              <!-- EDITABLE: Update description -->
+              <p class="font-body text-deep-espresso/70 text-base leading-relaxed mb-8">
+                An educational resource platform built for Ethiopian secondary-school students in grades 9–12. Providing structured study materials, subject guides and exam preparation resources aligned to the national curriculum.
+              </p>
+              <!-- EDITABLE: Update tech stack -->
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="text-xs font-body font-medium text-choco-brown border border-choco-brown/30 px-3 py-1">[Tech 1]</span>
+                <span class="text-xs font-body font-medium text-choco-brown border border-choco-brown/30 px-3 py-1">[Tech 2]</span>
+                <span class="text-xs font-body font-medium text-choco-brown border border-choco-brown/30 px-3 py-1">[Tech 3]</span>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <a href="#" class="btn-ghost text-choco-brown group">
+                View Project
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+              <a href="#" class="btn-ghost text-choco-brown group">
+                GitHub
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ── PROJECT 4: ATTENDANCE MANAGEMENT ── -->
+      <article class="project-card reveal">
+        <div class="grid md:grid-cols-2 gap-0 items-stretch">
+
+          <!-- Content (left) -->
+          <div class="bg-deep-espresso p-10 md:p-14 flex flex-col justify-between order-2 md:order-1">
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <span class="text-xs uppercase tracking-widest text-muted-sage font-body font-semibold">04</span>
+                <!-- EDITABLE: Update status -->
+                <span class="text-xs uppercase tracking-widest font-body font-semibold text-soft-mint bg-soft-mint/10 px-3 py-1 border border-soft-mint/30">Completed</span>
+              </div>
+              <h3 class="font-display text-5xl md:text-6xl text-warm-white mb-6 leading-none">ATTENDANCE<br />MANAGEMENT<br />SYSTEM</h3>
+              <!-- EDITABLE: Update description -->
+              <p class="font-body text-warm-white/60 text-base leading-relaxed mb-8">
+                A manual student attendance management application that streamlines the process of tracking, recording and reporting student attendance for educational institutions.
+              </p>
+              <!-- EDITABLE: Update tech stack -->
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="text-xs font-body font-medium text-soft-mint border border-soft-mint/30 px-3 py-1">[Tech 1]</span>
+                <span class="text-xs font-body font-medium text-soft-mint border border-soft-mint/30 px-3 py-1">[Tech 2]</span>
+                <span class="text-xs font-body font-medium text-soft-mint border border-soft-mint/30 px-3 py-1">[Tech 3]</span>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <a href="#" class="btn-ghost text-warm-white hover:text-soft-mint group">
+                View Project
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+              <a href="#" class="btn-ghost text-warm-white hover:text-soft-mint group">
+                GitHub
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Image (right) -->
+          <div class="project-tile h-72 md:h-auto min-h-[380px] bg-muted-sage/40 order-1 md:order-2">
+            <div class="w-full h-full flex items-center justify-center bg-muted-sage/30 relative overflow-hidden group">
+              <div class="text-center p-8 group-hover:scale-95 transition-transform duration-500">
+                <div class="font-display text-6xl text-choco-brown/20">ATTEND</div>
+                <div class="font-display text-6xl text-choco-brown/20">TRACK</div>
+              </div>
+              <div class="project-overlay">
+                <span class="text-xs uppercase tracking-widest text-muted-sage font-body mb-3">Attendance System</span>
+                <h3 class="font-display text-4xl text-warm-white mb-4">Attendance Management</h3>
+                <div class="flex gap-3 flex-wrap">
+                  <a href="#" class="text-xs uppercase tracking-widest text-soft-mint border-b border-soft-mint/40 hover:border-soft-mint transition-colors pb-0.5">View Project ↗</a>
+                  <a href="#" class="text-xs uppercase tracking-widest text-soft-mint border-b border-soft-mint/40 hover:border-soft-mint transition-colors pb-0.5">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       SKILLS SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="skills" class="bg-choco-brown py-24 md:py-36">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+
+      <!-- Header -->
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-16 md:mb-24 gap-6">
+        <div>
+          <div class="section-label mb-6 reveal" style="color: #B9CFC7;">
+            <span style="-webkit-text-stroke: 0; color: #B9CFC7;">Technical Arsenal</span>
+          </div>
+          <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-warm-white leading-none reveal" style="transition-delay:100ms">
+            SKILLS &amp;<br />TOOLS.
+          </h2>
+        </div>
+        <p class="max-w-xs font-body text-warm-white/50 text-sm leading-relaxed reveal" style="transition-delay:200ms">
+          Technologies and tools I work with and continue to learn.
+        </p>
+      </div>
+
+      <!-- Skills grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12 md:gap-16">
+
+        <!-- Programming Languages -->
+       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+
+  <!-- HTML -->
+  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
+    <i class="devicon-html5-plain colored text-4xl"></i>
+    <span class="text-sm font-medium text-choco-brown">HTML</span>
+  </div>
+
+  <!-- CSS -->
+  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
+    <i class="devicon-css3-plain colored text-4xl"></i>
+    <span class="text-sm font-medium text-choco-brown">CSS</span>
+  </div>
+
+  <!-- JavaScript -->
+  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
+    <i class="devicon-javascript-plain colored text-4xl"></i>
+    <span class="text-sm font-medium text-choco-brown">JavaScript</span>
+  </div>
+
+  <!-- PHP -->
+  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
+    <i class="devicon-php-plain colored text-4xl"></i>
+    <span class="text-sm font-medium text-choco-brown">PHP</span>
+  </div>
+
+</div>
+
+        <!-- Frontend -->
+       <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+<h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+            FRONTEND DEVELOPMENT
+  <!-- Tailwind CSS -->
+  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
+    <i class="devicon-tailwindcss-original colored text-4xl"></i>
+    <span class="text-sm font-medium text-choco-brown">Tailwind CSS</span>
+  </div>
+
+  <!-- React -->
+  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
+    <i class="devicon-react-original colored text-4xl"></i>
+    <span class="text-sm font-medium text-choco-brown">React</span>
+  </div>
+
+  <!-- Bootstrap -->
+  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
+    <i class="devicon-bootstrap-plain colored text-4xl"></i>
+    <span class="text-sm font-medium text-choco-brown">Bootstrap</span>
+  </div>
+
+</div>
+
+        <!-- Backend -->
+        <div class="reveal" style="transition-delay:200ms">
+          <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+            BACKEND DEVELOPMENT
+          </h3>
+          <div class="flex flex-wrap gap-3">
+            <!-- EDITABLE -->
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">Node.js</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">Express.js</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Backend Tool 3]</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Backend Tool 4]</span>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="reveal" style="transition-delay:300ms">
+          <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+            DATABASES
+          </h3>
+          <div class="flex flex-wrap gap-3">
+            <!-- EDITABLE -->
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Database 1]</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Database 2]</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Database 3]</span>
+          </div>
+        </div>
+
+        <!-- Dev Tools -->
+        <div class="reveal" style="transition-delay:400ms">
+          <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+            DEVELOPMENT TOOLS
+          </h3>
+          <div class="flex flex-wrap gap-3">
+            <!-- EDITABLE -->
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">Git</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">GitHub</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">VS Code</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Tool 4]</span>
+            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Tool 5]</span>
+          </div>
+        </div>
+
+        <!-- Currently Learning -->
+        <div class="reveal" style="transition-delay:500ms">
+          <h3 class="font-display text-2xl text-muted-sage mb-6 tracking-wider">
+            CURRENTLY LEARNING
+          </h3>
+          <div class="flex flex-wrap gap-3">
+            <!-- EDITABLE -->
+            <span class="skill-tag text-muted-sage border-muted-sage/30">[Learning 1]</span>
+            <span class="skill-tag text-muted-sage border-muted-sage/30">[Learning 2]</span>
+            <span class="skill-tag text-muted-sage border-muted-sage/30">[Learning 3]</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       EDUCATION SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="education" class="bg-soft-mint py-24 md:py-36">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+
+      <!-- Header -->
+      <div class="mb-16 md:mb-24">
+        <div class="section-label mb-6 reveal">Academic Journey</div>
+        <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-choco-brown leading-none reveal" style="transition-delay:100ms">
+          EDUCATION<br />&amp; GROWTH.
+        </h2>
+      </div>
+
+      <!-- Education + Achievements grid -->
+      <div class="grid lg:grid-cols-2 gap-16 md:gap-24">
+
+        <!-- Timeline -->
+        <div>
+          <h3 class="font-display text-3xl text-choco-brown mb-10 reveal">ACADEMIC HISTORY</h3>
+
+          <div class="timeline-item reveal" style="transition-delay:100ms">
+            <div class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage mb-1">
+              <!-- EDITABLE: Year range -->
+              [Start Year] — Present
+            </div>
+            <h4 class="font-body text-xl font-semibold text-choco-brown mb-1">
+              <!-- EDITABLE: Your degree -->
+              [Degree Name]
+            </h4>
+            <p class="font-body text-deep-espresso/70 text-sm mb-2">
+              <!-- EDITABLE: Your university -->
+              [University Name] · [City, Country]
+            </p>
+            <p class="font-body text-deep-espresso/60 text-sm leading-relaxed">
+              <!-- EDITABLE: Brief description of your studies -->
+              [Brief description of your program, focus areas, or notable coursework. This is a placeholder — replace it with your actual study details.]
+            </p>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay:200ms">
+            <div class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage mb-1">
+              <!-- EDITABLE: Year range -->
+              [Start Year] — [End Year]
+            </div>
+            <h4 class="font-body text-xl font-semibold text-choco-brown mb-1">
+              <!-- EDITABLE: High school -->
+              High School Diploma
+            </h4>
+            <p class="font-body text-deep-espresso/70 text-sm mb-2">
+              <!-- EDITABLE -->
+              [High School Name] · [City, Country]
+            </p>
+            <p class="font-body text-deep-espresso/60 text-sm leading-relaxed">
+              <!-- EDITABLE -->
+              [Brief description of your high school experience, achievements or focus areas. Replace this placeholder with your real information.]
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Achievements & Certifications -->
+        <div>
+          <h3 class="font-display text-3xl text-choco-brown mb-10 reveal">CERTIFICATIONS &amp; ACHIEVEMENTS</h3>
+
+          <div class="space-y-6">
+
+            <!-- Cert item (repeat as needed) -->
+            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:100ms">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Certificate / Course</span>
+                  <h4 class="font-body text-base font-semibold text-choco-brown">
+                    <!-- EDITABLE -->
+                    [Certificate or Course Name]
+                  </h4>
+                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
+                    <!-- EDITABLE -->
+                    [Issuing Platform / Institution]
+                  </p>
+                </div>
+                <!-- EDITABLE: Year -->
+                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
+              </div>
+            </div>
+
+            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:150ms">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Academic Achievement</span>
+                  <h4 class="font-body text-base font-semibold text-choco-brown">
+                    <!-- EDITABLE -->
+                    [Achievement Name]
+                  </h4>
+                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
+                    <!-- EDITABLE -->
+                    [Description or institution]
+                  </p>
+                </div>
+                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
+              </div>
+            </div>
+
+            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:200ms">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Volunteering / Leadership</span>
+                  <h4 class="font-body text-base font-semibold text-choco-brown">
+                    <!-- EDITABLE -->
+                    [Role or Activity Name]
+                  </h4>
+                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
+                    <!-- EDITABLE -->
+                    [Organization or context]
+                  </p>
+                </div>
+                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
+              </div>
+            </div>
+
+            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:250ms">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Extracurricular</span>
+                  <h4 class="font-body text-base font-semibold text-choco-brown">
+                    <!-- EDITABLE -->
+                    [Club / Activity / Hackathon]
+                  </h4>
+                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
+                    <!-- EDITABLE -->
+                    [Description or outcome]
+                  </p>
+                </div>
+                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="contact" class="bg-warm-white py-24 md:py-36">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+
+      <!-- Header -->
+      <div class="mb-16 md:mb-24">
+        <div class="section-label mb-6 reveal">Get In Touch</div>
+        <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-choco-brown leading-none reveal" style="transition-delay:100ms">
+          LET'S BUILD<br />SOMETHING<br />TOGETHER.
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-16 md:gap-24">
+
+        <!-- Left: message + social links -->
+        <div class="reveal">
+          <p class="font-body text-xl text-deep-espresso/70 leading-relaxed mb-12 max-w-md">
+            Whether you have a project idea, an opportunity, or just want to say hello — I'd love to hear from you. I'm currently open to internships, collaborations and conversations.
+          </p>
+
+          <!-- Direct email -->
+          <div class="mb-10">
+            <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-3">Email</span>
+            <!-- EDITABLE: Replace with your email -->
+            <a href="mailto:beimenetsisay30@gmail.com" class="font-display text-2xl text-choco-brown hover:text-muted-sage transition-colors">
+              beimenetsisay30@gmail.com
+            </a>
+          </div>
+
+          <!-- Social links -->
+          <div class="flex flex-col gap-4">
+            <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage">Find Me Online</span>
+            <div class="flex flex-wrap gap-4">
+              <!-- EDITABLE: Replace href values with actual profile URLs -->
+              <a href="https://github.com/Beimenet" class="btn-ghost text-choco-brown group" aria-label="GitHub profile">
+                GitHub
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/beimenet-sisay-0a1b8b20a/" class="btn-ghost text-choco-brown group" aria-label="LinkedIn profile">
+                LinkedIn
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact form -->
+        <div class="reveal" style="transition-delay:150ms">
+          <form id="contact-form" novalidate class="space-y-10">
+
+            <!-- Honeypot (spam protection) -->
+            <div style="display:none" aria-hidden="true">
+              <input type="text" name="website" id="hp-website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div>
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" name="name" class="form-input"
+                     placeholder="Your full name" autocomplete="name" required />
+              <span class="form-error text-red-500 text-xs mt-1 hidden" data-for="name"></span>
+            </div>
+
+            <div>
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input"
+                     placeholder="your@email.com" autocomplete="email" required />
+              <span class="form-error text-red-500 text-xs mt-1 hidden" data-for="email"></span>
+            </div>
+
+            <div>
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input"
+                     placeholder="What's this about?" required />
+              <span class="form-error text-red-500 text-xs mt-1 hidden" data-for="subject"></span>
+            </div>
+
+            <div>
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" rows="5" class="form-input resize-none"
+                        placeholder="Tell me about your project or opportunity..." required></textarea>
+              <span class="form-error text-red-500 text-xs mt-1 hidden" data-for="message"></span>
+            </div>
+
+            <!-- Response message -->
+            <div id="form-response" class="hidden text-sm font-body font-medium py-3 px-4" role="alert"></div>
+
+            <button type="submit" id="submit-btn" class="btn-primary w-full md:w-auto flex items-center justify-center gap-3">
+              <span id="submit-text">Send Message</span>
+              <svg id="submit-spinner" class="hidden w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.4 0 0 5.4 0 12h4z"/>
+              </svg>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="bg-choco-brown py-10">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row items-center justify-between gap-6">
+
+      <div class="font-display text-2xl text-soft-mint tracking-widest">
+        <!-- EDITABLE: Your initials -->
+        Beimenet Sisay<span class="text-muted-sage/50">.</span>
+      </div>
+
+      <p class="font-body text-xs text-warm-white/30 text-center">
+        <!-- EDITABLE: Your name -->
+        © <span id="year"></span> Beimenet Sisay. Designed &amp; built with intention.
+      </p>
+
+      <div class="flex gap-6">
+        <a href="https://github.com/Beimenet" class="font-body text-xs uppercase tracking-widest text-warm-white/50 hover:text-soft-mint transition-colors">GitHub</a>
+        <a href="https://www.linkedin.com/in/beimenet-sisay-0a1b8b20a/" class="font-body text-xs uppercase tracking-widest text-warm-white/50 hover:text-soft-mint transition-colors">LinkedIn</a>
+        <!-- EDITABLE: Replace href with mailto: link -->
+        <a href="mailto:beimenetsisay30@gmail.com" class="font-body text-xs uppercase tracking-widest text-warm-white/50 hover:text-soft-mint transition-colors">Email</a>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Back to Top -->
+  <button id="back-to-top"
+          aria-label="Back to top"
+          class="fixed bottom-8 right-8 w-12 h-12 bg-choco-brown text-warm-white flex items-center justify-center
+                 opacity-0 translate-y-4 pointer-events-none z-30 hover:bg-deep-espresso transition-colors">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+    </svg>
+  </button>
+
+
+  <!-- JavaScript modules -->
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
