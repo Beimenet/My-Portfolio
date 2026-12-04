@@ -85,58 +85,55 @@
   <!-- ═══════════════════════════════════════════════
        HERO SECTION
   ═══════════════════════════════════════════════ -->
-  <section id="hero" class="relative min-h-screen bg-soft-mint flex flex-col justify-end pb-16 md:pb-24 overflow-hidden">
+ 
+<section id="home" class="hero-section">
+  <div class="hero-content">
 
-    <!-- Background editorial large text -->
-    <div class="absolute top-0 right-0 font-display text-[18vw] text-choco-brown/5 leading-none select-none pointer-events-none pr-4 pt-16 hidden lg:block">
-      DEV
-    </div>
+    <!-- Left: Introduction -->
+    <div class="hero-text">
+      <p class="hero-eyebrow">HELLO, I'M</p>
 
-    
-
-    <!-- Vertical side label -->
-    <div class="hidden lg:block absolute right-10 bottom-32 writing-vertical text-xs uppercase tracking-widest text-muted-sage font-body font-semibold select-none">
-      Scroll to explore
-    </div>
-
-    <!-- Hero content -->
-    <div class="max-w-7xl mx-auto px-6 md:px-10 w-full">
-
-      <!-- Section label -->
-      <div class="section-label mb-6 reveal">
-        <!-- EDITABLE: Your role or tagline -->
-        Engineering Student & Aspiring Developer
-      </div>
-
-      <!-- Main headline -->
-      <h1 class="font-display text-[13vw] md:text-[11vw] lg:text-[9vw] text-choco-brown leading-[0.9] mb-6 reveal" style="transition-delay:100ms">
-        HELLO,<br />
-        I'M A<br />
-        <span class="text-stroke">DEVELOPER</span><br />
-        IN THE MAKING.
+      <h1>
+        Beimenet<span>.</span>
       </h1>
 
-      <!-- Supporting text + buttons -->
-      <div class="mt-10 grid md:grid-cols-2 gap-10 items-end">
-        <p class="font-body text-lg md:text-xl text-deep-espresso/80 max-w-lg leading-relaxed reveal" style="transition-delay:200ms">
-          Engineering student. Creative thinker. Aspiring software engineer passionate about building meaningful digital experiences.
-        </p>
+      <h2>Aspiring Software Engineer</h2>
 
-        <div class="flex flex-wrap gap-4 md:justify-end reveal" style="transition-delay:300ms">
-          <a href="#projects" class="btn-primary">Explore My Work</a>
-          <a href="#contact"  class="btn-outline">Contact Me</a>
-        </div>
+      <p class="hero-description">
+        I'm a first-year engineering student passionate about
+        technology, software development, and building meaningful
+        digital experiences.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="hero-btn primary-btn">
+          Explore My Work
+        </a>
+
+        <a href="#contact" class="hero-btn secondary-btn">
+          Get in Touch
+        </a>
       </div>
     </div>
 
-    <!-- Scroll indicator -->
-    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
-      <span class="text-xs uppercase tracking-widest font-body text-deep-espresso">Scroll</span>
-      <div class="w-px h-10 bg-deep-espresso/40 relative overflow-hidden">
-        <div class="absolute inset-0 bg-choco-brown" style="animation: scroll-line 2s ease infinite;"></div>
+    <!-- Right: Portrait -->
+    <div class="hero-image-wrapper">
+      <div class="hero-image-circle">
+        <img
+          src="images/profile.jpg"
+          alt="Portrait of Beimenet"
+          class="hero-image"
+        />
+      </div>
+
+      <div class="hero-floating-label">
+        <span class="status-dot"></span>
+        Open to learning & opportunities
       </div>
     </div>
-  </section>
+
+  </div>
+</section>
 
   <style>
     @keyframes scroll-line {
@@ -173,28 +170,30 @@
         <div class="md:pt-24 space-y-8">
           <!-- EDITABLE: Replace all bracketed content with your real information -->
           <p class="font-body text-xl md:text-2xl text-deep-espresso leading-relaxed reveal" style="transition-delay:150ms">
-            I'm <strong>[Your Name]</strong>, an engineering student with a deep passion for software development and technology. I thrive at the intersection of creative problem-solving and technical execution.
+            I'm <strong>Beimenet</strong>, an engineering student with a deep passion for software development and technology. I thrive at the intersection of creative problem-solving and technical execution.
           </p>
 
-          <p class="font-body text-base md:text-lg text-deep-espresso/70 leading-relaxed reveal" style="transition-delay:200ms">
-            Currently pursuing my degree in <strong>[Your Field of Study]</strong> at <strong>[Your University]</strong>, I spend my time building practical solutions, exploring new technologies, and working on projects that make a real difference.
-          </p>
+          
+          <!---my stuffffffffffffffff->
 
-          <p class="font-body text-base md:text-lg text-deep-espresso/70 leading-relaxed reveal" style="transition-delay:250ms">
-            My approach blends analytical thinking with a love for clean, well-crafted software. Whether it's architecting a backend system or designing an intuitive user interface, I care deeply about the craft.
-          </p>
+
+
+
+
+
+
 
           <!-- Personal details grid -->
           <div class="grid grid-cols-2 gap-6 pt-6 border-t border-choco-brown/20 reveal" style="transition-delay:300ms">
             <div>
               <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Based In</span>
               <!-- EDITABLE -->
-              <span class="font-body text-deep-espresso font-medium">[Your City, Country]</span>
+              <span class="font-body text-deep-espresso font-medium">Addis ababa, Ethiopia</span>
             </div>
             <div>
               <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Studying</span>
               <!-- EDITABLE -->
-              <span class="font-body text-deep-espresso font-medium">[Your Degree Year]</span>
+              <span class="font-body text-deep-espresso font-medium">Freshman-Engineering</span>
             </div>
             <div>
               <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Focus Area</span>
@@ -500,279 +499,249 @@
     <div class="max-w-7xl mx-auto px-6 md:px-10">
 
       <!-- Header -->
-      <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-16 md:mb-24 gap-6">
-        <div>
-          <div class="section-label mb-6 reveal" style="color: #B9CFC7;">
-            <span style="-webkit-text-stroke: 0; color: #B9CFC7;">Technical Arsenal</span>
-          </div>
-          <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-warm-white leading-none reveal" style="transition-delay:100ms">
-            SKILLS &amp;<br />TOOLS.
-          </h2>
-        </div>
-        <p class="max-w-xs font-body text-warm-white/50 text-sm leading-relaxed reveal" style="transition-delay:200ms">
-          Technologies and tools I work with and continue to learn.
-        </p>
+      
+<!-- Skills grid -->
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12 md:gap-16">
+
+  <!-- Programming Languages -->
+  <div class="reveal">
+    <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+      PROGRAMMING LANGUAGES
+    </h3>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+      <div class="skill-card">
+        <i class="devicon-html5-plain colored skill-icon"></i>
+        <h4>HTML</h4>
+        <p>Building the structure and content of web pages.</p>
       </div>
-
-      <!-- Skills grid -->
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12 md:gap-16">
-
-        <!-- Programming Languages -->
-       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-
-  <!-- HTML -->
-  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
-    <i class="devicon-html5-plain colored text-4xl"></i>
-    <span class="text-sm font-medium text-choco-brown">HTML</span>
-  </div>
-
-  <!-- CSS -->
-  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
-    <i class="devicon-css3-plain colored text-4xl"></i>
-    <span class="text-sm font-medium text-choco-brown">CSS</span>
-  </div>
-
-  <!-- JavaScript -->
-  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
-    <i class="devicon-javascript-plain colored text-4xl"></i>
-    <span class="text-sm font-medium text-choco-brown">JavaScript</span>
-  </div>
-
-  <!-- PHP -->
-  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
-    <i class="devicon-php-plain colored text-4xl"></i>
-    <span class="text-sm font-medium text-choco-brown">PHP</span>
-  </div>
-
-</div>
-
-        <!-- Frontend -->
-       <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
-<h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
-            FRONTEND DEVELOPMENT
-  <!-- Tailwind CSS -->
-  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
-    <i class="devicon-tailwindcss-original colored text-4xl"></i>
-    <span class="text-sm font-medium text-choco-brown">Tailwind CSS</span>
-  </div>
-
-  <!-- React -->
-  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
-    <i class="devicon-react-original colored text-4xl"></i>
-    <span class="text-sm font-medium text-choco-brown">React</span>
-  </div>
-
-  <!-- Bootstrap -->
-  <div class="flex flex-col items-center gap-3 p-4 rounded-xl bg-warm-white">
-    <i class="devicon-bootstrap-plain colored text-4xl"></i>
-    <span class="text-sm font-medium text-choco-brown">Bootstrap</span>
-  </div>
-
-</div>
-
-        <!-- Backend -->
-        <div class="reveal" style="transition-delay:200ms">
-          <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
-            BACKEND DEVELOPMENT
-          </h3>
-          <div class="flex flex-wrap gap-3">
-            <!-- EDITABLE -->
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">Node.js</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">Express.js</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Backend Tool 3]</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Backend Tool 4]</span>
-          </div>
-        </div>
-
-        <!-- Databases -->
-        <div class="reveal" style="transition-delay:300ms">
-          <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
-            DATABASES
-          </h3>
-          <div class="flex flex-wrap gap-3">
-            <!-- EDITABLE -->
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Database 1]</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Database 2]</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Database 3]</span>
-          </div>
-        </div>
-
-        <!-- Dev Tools -->
-        <div class="reveal" style="transition-delay:400ms">
-          <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
-            DEVELOPMENT TOOLS
-          </h3>
-          <div class="flex flex-wrap gap-3">
-            <!-- EDITABLE -->
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">Git</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">GitHub</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">VS Code</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Tool 4]</span>
-            <span class="skill-tag text-warm-white border-warm-white/20 hover:bg-warm-white hover:text-choco-brown">[Tool 5]</span>
-          </div>
-        </div>
-
-        <!-- Currently Learning -->
-        <div class="reveal" style="transition-delay:500ms">
-          <h3 class="font-display text-2xl text-muted-sage mb-6 tracking-wider">
-            CURRENTLY LEARNING
-          </h3>
-          <div class="flex flex-wrap gap-3">
-            <!-- EDITABLE -->
-            <span class="skill-tag text-muted-sage border-muted-sage/30">[Learning 1]</span>
-            <span class="skill-tag text-muted-sage border-muted-sage/30">[Learning 2]</span>
-            <span class="skill-tag text-muted-sage border-muted-sage/30">[Learning 3]</span>
-          </div>
-        </div>
-
+      <div class="skill-card">
+        <i class="devicon-css3-plain colored skill-icon"></i>
+        <h4>CSS</h4>
+        <p>Styling layouts and creating responsive designs.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-javascript-plain colored skill-icon"></i>
+        <h4>JavaScript</h4>
+        <p>Creating interactive and dynamic experiences.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-php-plain colored skill-icon"></i>
+        <h4>PHP</h4>
+        <p>Developing server-side functionality.</p>
       </div>
     </div>
+  </div>
+
+  <!-- Frontend -->
+  <div class="reveal" style="transition-delay:100ms">
+    <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+      FRONTEND DEVELOPMENT
+    </h3>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+      <div class="skill-card">
+        <i class="devicon-tailwindcss-original skill-icon"></i>
+        <h4>Tailwind CSS</h4>
+        <p>Building custom interfaces with utility classes.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-react-original colored skill-icon"></i>
+        <h4>React</h4>
+        <p>Creating reusable UI components.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-bootstrap-plain colored skill-icon"></i>
+        <h4>Bootstrap</h4>
+        <p>Building responsive interfaces with a UI framework.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backend -->
+ 
+  <!-- Backend -->
+  <div class="reveal" style="transition-delay:200ms">
+    <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+      BACKEND DEVELOPMENT
+    </h3>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+      <div class="skill-card">
+        <i class="devicon-nodejs-plain colored skill-icon"></i>
+        <h4>Node.js</h4>
+        <p>Building server-side applications with JavaScript.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-express-original skill-icon"></i>
+        <h4>Express.js</h4>
+        <p>Creating backend routes and APIs.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Databases -->
+  <div class="reveal" style="transition-delay:300ms">
+    <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+      DATABASES
+    </h3>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+      <div class="skill-card">
+        <i class="devicon-postgresql-plain colored skill-icon"></i>
+        <h4>PostgreSQL</h4>
+        <p>Working with relational databases and SQL.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Development Tools -->
+  <div class="reveal" style="transition-delay:400ms">
+    <h3 class="font-display text-2xl text-soft-mint mb-6 tracking-wider">
+      DEVELOPMENT TOOLS
+    </h3>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+      <div class="skill-card">
+        <i class="devicon-git-plain colored skill-icon"></i>
+        <h4>Git</h4>
+        <p>Tracking changes and managing code versions.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-github-original skill-icon"></i>
+        <h4>GitHub</h4>
+        <p>Hosting code and collaborating on projects.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-vscode-plain colored skill-icon"></i>
+        <h4>VS Code</h4>
+        <p>Writing and debugging code.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Currently Learning -->
+  <div class="reveal" style="transition-delay:500ms">
+    <h3 class="font-display text-2xl text-muted-sage mb-6 tracking-wider">
+      CURRENTLY LEARNING
+    </h3>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+      <div class="skill-card">
+        <i class="devicon-python-plain colored skill-icon"></i>
+        <h4>Data Science</h4>
+        <p>Exploring data analysis and data science fundamentals.</p>
+      </div>
+      <div class="skill-card">
+        <i class="devicon-cisco-plain colored skill-icon"></i>
+        <h4>Cisco Networking</h4>
+        <p>Learning networking concepts through Cisco courses.</p>
+      </div>
+    </div>
+  </div>
+
+
   </section>
 
 
   <!-- ═══════════════════════════════════════════════
        EDUCATION SECTION
   ═══════════════════════════════════════════════ -->
-  <section id="education" class="bg-soft-mint py-24 md:py-36">
-    <div class="max-w-7xl mx-auto px-6 md:px-10">
+ 
+<section id="education" class="bg-soft-mint py-24 md:py-36">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
 
-      <!-- Header -->
-      <div class="mb-16 md:mb-24">
-        <div class="section-label mb-6 reveal">Academic Journey</div>
-        <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-choco-brown leading-none reveal" style="transition-delay:100ms">
-          EDUCATION<br />&amp; GROWTH.
-        </h2>
-      </div>
+    <!-- Header -->
+    <div class="mb-16 md:mb-24">
+      <div class="section-label mb-6 reveal">Academic Journey</div>
+      <h2 class="font-display text-[11vw] md:text-7xl lg:text-8xl text-choco-brown leading-none reveal" style="transition-delay:100ms">
+        EDUCATION<br />&amp; GROWTH.
+      </h2>
+    </div>
 
-      <!-- Education + Achievements grid -->
-      <div class="grid lg:grid-cols-2 gap-16 md:gap-24">
+    <div class="grid lg:grid-cols-2 gap-16 md:gap-24">
 
-        <!-- Timeline -->
-        <div>
-          <h3 class="font-display text-3xl text-choco-brown mb-10 reveal">ACADEMIC HISTORY</h3>
+      <!-- Academic Timeline -->
+      <div>
+        <h3 class="font-display text-3xl text-choco-brown mb-12 reveal">
+          ACADEMIC HISTORY
+        </h3>
 
-          <div class="timeline-item reveal" style="transition-delay:100ms">
-            <div class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage mb-1">
-              <!-- EDITABLE: Year range -->
-              [Start Year] — Present
-            </div>
-            <h4 class="font-body text-xl font-semibold text-choco-brown mb-1">
-              <!-- EDITABLE: Your degree -->
-              [Degree Name]
-            </h4>
-            <p class="font-body text-deep-espresso/70 text-sm mb-2">
-              <!-- EDITABLE: Your university -->
-              [University Name] · [City, Country]
-            </p>
-            <p class="font-body text-deep-espresso/60 text-sm leading-relaxed">
-              <!-- EDITABLE: Brief description of your studies -->
-              [Brief description of your program, focus areas, or notable coursework. This is a placeholder — replace it with your actual study details.]
-            </p>
+        <div class="timeline-item reveal" style="transition-delay:100ms">
+          <div class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage mb-2">
+            2025 — Present
           </div>
-
-          <div class="timeline-item reveal" style="transition-delay:200ms">
-            <div class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage mb-1">
-              <!-- EDITABLE: Year range -->
-              [Start Year] — [End Year]
-            </div>
-            <h4 class="font-body text-xl font-semibold text-choco-brown mb-1">
-              <!-- EDITABLE: High school -->
-              High School Diploma
-            </h4>
-            <p class="font-body text-deep-espresso/70 text-sm mb-2">
-              <!-- EDITABLE -->
-              [High School Name] · [City, Country]
-            </p>
-            <p class="font-body text-deep-espresso/60 text-sm leading-relaxed">
-              <!-- EDITABLE -->
-              [Brief description of your high school experience, achievements or focus areas. Replace this placeholder with your real information.]
-            </p>
-          </div>
-
+          <h4 class="font-body text-xl font-semibold text-choco-brown mb-1">
+            First-Year Engineering
+          </h4>
+          <p class="font-body text-deep-espresso/70 text-sm mb-3">
+            Addis Ababa Science and Technology University · Ethiopia
+          </p>
+          <p class="font-body text-deep-espresso/60 text-sm leading-relaxed">
+            Currently completing the first-year engineering program, building a foundation in technical and analytical subjects before selecting a specific engineering major.
+          </p>
         </div>
 
-        <!-- Achievements & Certifications -->
-        <div>
-          <h3 class="font-display text-3xl text-choco-brown mb-10 reveal">CERTIFICATIONS &amp; ACHIEVEMENTS</h3>
-
-          <div class="space-y-6">
-
-            <!-- Cert item (repeat as needed) -->
-            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:100ms">
-              <div class="flex items-start justify-between gap-4">
-                <div>
-                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Certificate / Course</span>
-                  <h4 class="font-body text-base font-semibold text-choco-brown">
-                    <!-- EDITABLE -->
-                    [Certificate or Course Name]
-                  </h4>
-                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
-                    <!-- EDITABLE -->
-                    [Issuing Platform / Institution]
-                  </p>
-                </div>
-                <!-- EDITABLE: Year -->
-                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
-              </div>
-            </div>
-
-            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:150ms">
-              <div class="flex items-start justify-between gap-4">
-                <div>
-                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Academic Achievement</span>
-                  <h4 class="font-body text-base font-semibold text-choco-brown">
-                    <!-- EDITABLE -->
-                    [Achievement Name]
-                  </h4>
-                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
-                    <!-- EDITABLE -->
-                    [Description or institution]
-                  </p>
-                </div>
-                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
-              </div>
-            </div>
-
-            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:200ms">
-              <div class="flex items-start justify-between gap-4">
-                <div>
-                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Volunteering / Leadership</span>
-                  <h4 class="font-body text-base font-semibold text-choco-brown">
-                    <!-- EDITABLE -->
-                    [Role or Activity Name]
-                  </h4>
-                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
-                    <!-- EDITABLE -->
-                    [Organization or context]
-                  </p>
-                </div>
-                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
-              </div>
-            </div>
-
-            <div class="border-b border-choco-brown/15 pb-6 reveal" style="transition-delay:250ms">
-              <div class="flex items-start justify-between gap-4">
-                <div>
-                  <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-1">Extracurricular</span>
-                  <h4 class="font-body text-base font-semibold text-choco-brown">
-                    <!-- EDITABLE -->
-                    [Club / Activity / Hackathon]
-                  </h4>
-                  <p class="font-body text-sm text-deep-espresso/60 mt-1">
-                    <!-- EDITABLE -->
-                    [Description or outcome]
-                  </p>
-                </div>
-                <span class="text-xs font-body text-muted-sage whitespace-nowrap">[Year]</span>
-              </div>
-            </div>
-
+        <div class="timeline-item reveal" style="transition-delay:200ms">
+          <div class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage mb-2">
+            Completed 2025
           </div>
+          <h4 class="font-body text-xl font-semibold text-choco-brown mb-1">
+            High School Diploma
+          </h4>
+          <p class="font-body text-deep-espresso/70 text-sm mb-3">
+            Secondary Education · Ethiopia
+          </p>
+          <p class="font-body text-deep-espresso/60 text-sm leading-relaxed">
+            Completed Grade 12 with an academic average of 88%, developing a strong foundation for further studies in technology and engineering.
+          </p>
+        </div>
+      </div>
+
+      <!-- Academic Highlights -->
+      <div>
+        <h3 class="font-display text-3xl text-choco-brown mb-12 reveal">
+          HIGHLIGHTS &amp; DEVELOPMENT
+        </h3>
+
+        <!-- Academic Average -->
+        <div class="border-b border-choco-brown/15 pb-8 mb-8 reveal" style="transition-delay:100ms">
+          <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-3">
+            Academic Performance
+          </span>
+          <div class="flex items-end gap-3">
+            <span class="font-display text-7xl text-choco-brown">88%</span>
+            <span class="font-body text-sm text-deep-espresso/60 mb-3">
+              Grade 12 average · 2025
+            </span>
+          </div>
+        </div>
+
+        <!-- Online Learning -->
+        <div class="border-b border-choco-brown/15 pb-8 mb-8 reveal" style="transition-delay:200ms">
+          <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-3">
+            Online Learning
+          </span>
+          <h4 class="font-body text-lg font-semibold text-choco-brown mb-2">
+            Continuous Technical Learning
+          </h4>
+          <p class="font-body text-sm text-deep-espresso/60 leading-relaxed">
+            Exploring additional technical subjects through online courses and professional learning platforms.
+          </p>
+        </div>
+
+        <!-- Community -->
+        <div class="border-b border-choco-brown/15 pb-8 reveal" style="transition-delay:300ms">
+          <span class="text-xs uppercase tracking-widest font-body font-semibold text-muted-sage block mb-3">
+            Community &amp; Leadership
+          </span>
+          <h4 class="font-body text-lg font-semibold text-choco-brown mb-2">
+            Volunteering &amp; Extracurricular Activities
+          </h4>
+          <p class="font-body text-sm text-deep-espresso/60 leading-relaxed">
+            Involved in community activities, volunteering, and extracurricular experiences beyond the classroom.
+          </p>
         </div>
 
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
 
 
   <!-- ═══════════════════════════════════════════════
